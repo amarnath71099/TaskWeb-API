@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "4UHmJDno+ZE=",
+  "success": true,
+  "projectFilePath": "D:\\Amar\\WithFullStack\\TaskManagement\\TaskWeb-API\\TaskWeb-API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SBNAPC-47\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\SBNAPC-47\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
